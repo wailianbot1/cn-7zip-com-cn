@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wailianbot1.github.io/cn-7zip-com-cn/sitemap.xml

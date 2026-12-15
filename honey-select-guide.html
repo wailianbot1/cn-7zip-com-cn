@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Select 安装设置教程：honeyselect_64 启动、中文设置与 hs人物卡怎么用</title>
+<meta name="description" content="Honey Select（甜蜜选择）4K 整合版从解压到开玩的设置教程：honeyselect_64 和 32 位怎么选、honeyselect中文设置和分辨率在 InitSetting 里怎么调、hs人物卡怎么用、放在哪个位置，以及 honeyselect打不开时的排查顺序。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wailianbot1.github.io/cn-7zip-com-cn/honey-select-guide.html">
+<meta property="og:title" content="Honey Select 安装设置教程：honeyselect_64 启动、中文设置与 hs人物卡怎么用">
+<meta property="og:description" content="Honey Select（甜蜜选择）4K 整合版从解压到开玩的设置教程：honeyselect_64 启动、honeyselect中文设置、hs人物卡怎么用和 honeyselect打不开的排查顺序。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/cn-7zip-com-cn/honey-select-guide.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Honey Select 安装设置教程：honeyselect_64 启动、中文设置与 hs人物卡怎么用","description":"Honey Select（甜蜜选择）4K 整合版从解压到开玩的设置教程：honeyselect_64 启动、honeyselect中文设置、hs人物卡怎么用和 honeyselect打不开的排查顺序。","inLanguage":"zh-CN","mainEntityOfPage":"https://wailianbot1.github.io/cn-7zip-com-cn/honey-select-guide.html","author":{"@type":"Organization","name":"游戏资料笔记"},"datePublished":"2026-12-15"}</script>
+<style>
+body{margin:0;background:#f3f7ff;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#1f6feb;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #1f6feb;padding-left:10px;margin:1.6em 0 .6em}
+h3{font-size:1.05rem;margin:1.2em 0 .4em}
+a{color:#1f6feb} code{background:#f3f7ff;padding:1px 5px;border-radius:3px;font-size:.95em;word-break:break-all}
+.tw{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:1em 0;min-width:480px} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top} th{background:#f3f7ff}
+ol li,ul li{margin:.3em 0}
+.btn{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 22px;border-radius:6px;font-weight:bold;margin:.4em 0}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+@media (max-width:480px){main{padding:16px 14px 40px}h1{font-size:1.35rem}h2{font-size:1.12rem}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/cn-7zip-com-cn/">大体积游戏压缩包解压教程</a> › Honey Select 安装设置</div>
+<article>
+<h1>Honey Select 安装设置教程：从 honeyselect_64 启动到 hs人物卡怎么用</h1>
+<p>Honey Select 的中文名是「甜蜜选择」，简称 HS。很多玩家拿到 4K 整合版之后，卡在同几件事上：目录里好几个 exe 不知道点哪个、想把界面调成中文、人物卡放进去了却看不到，或者双击之后干脆没反应。这篇按实际顺序把设置和排查走一遍，每一步都附上对应的详细说明页。</p>
+<p>Honey Select 是电脑（Windows）游戏，只能在电脑上玩，没有手机版，也没有安卓版。</p>
+
+<h2>开始前：先确认手里是哪个整合版</h2>
+<p>常见的 HS 4K 整合版有两条线，内容和体量不一样，装之前先对一下：</p>
+<div class="tw"><table>
+<thead><tr><th>版本</th><th>特点</th><th>适合谁</th></tr></thead>
+<tbody>
+<tr><td>HS高清4K整合版 v2.0（硬盘版）</td><td>也常被叫作 honeyselect汉化硬盘版 或 简约hs高清4k整合版，约 2000 张人物卡，MOD 已整合</td><td>想尽快进游戏、先试用人物卡的人</td></tr>
+<tr><td>HoneySelect 4K 10.1–16.0 汉化整合版</td><td>对应联想里出现的 hs4k高清整合版ver.16，约 86.8G，版本线更长</td><td>确定长期玩、想一次备齐较新内容的人</td></tr>
+</tbody></table></div>
+<p>两个版本的对比可以看 <a href="https://cn-7zip.com.cn/game/">Honey Select 4K 整合版列表</a>，单独的版本说明分别在 <a href="https://cn-7zip.com.cn/game/honey-select-4k-v2-2000/">HS高清4K整合版 v2.0 硬盘版说明</a> 和 <a href="https://cn-7zip.com.cn/game/honeyselect-4k-z4k-10-16/">HoneySelect 4K 10.1–16.0 汉化整合版说明</a>。不管选哪个，都不要把两个包解压到同一个目录。</p>
+
+<h2>第 1 步：解压到纯英文路径</h2>
+<ol>
+<li>确认压缩包或分卷已经完整下载，放在同一个文件夹。</li>
+<li>双击整合版自解压 exe（例如「HS完美整合版.exe」）。</li>
+<li>目标目录选纯英文路径，例如 <code>D:\Games\HoneySelect</code>，不要放在带中文的文件夹或桌面的中文用户目录下。</li>
+<li>解压完成后桌面会有快捷方式，其他不用额外操作。</li>
+</ol>
+<p>中文路径容易引起读取失败或白屏，原因和解压细节见 <a href="https://cn-7zip.com.cn/guide/hs-english-path/">Honey Select 为什么要用纯英文路径解压</a>。</p>
+
+<h2>第 2 步：honeyselect_64 和 32 位启动程序怎么选</h2>
+<p>解压后的目录里通常有四个启动程序，区别只在两点：系统位数，以及进游戏还是进工作室。</p>
+<div class="tw"><table>
+<thead><tr><th>程序</th><th>用途</th></tr></thead>
+<tbody>
+<tr><td>HoneySelect_64.exe</td><td>64 位系统进游戏，现在的电脑基本都用它</td></tr>
+<tr><td>HoneySelect_32.exe</td><td>32 位系统进游戏</td></tr>
+<tr><td>HoneyStudio_64.exe / HoneyStudio_32.exe</td><td>摄影工作室模式，按系统位数选</td></tr>
+</tbody></table></div>
+<p>搜索里写成 honeyselect_64 的，指的就是 <code>HoneySelect_64.exe</code>。进游戏点 HoneySelect 开头的程序，想摆姿势、调镜头拍照就点 HoneyStudio 开头的程序，两者不是同一个入口。更细的对照见 <a href="https://cn-7zip.com.cn/guide/hs-64-32-exe/">HoneySelect_64.exe 和 HoneySelect_32.exe 该点哪个</a>。</p>
+
+<h2>第 3 步：honeyselect中文设置和分辨率</h2>
+<p>整合版一般已经带中文，想调整语言、分辨率或画质，运行游戏目录里的 <code>InitSetting</code>：</p>
+<ol>
+<li>打开 InitSetting，在语言选项里确认中文。</li>
+<li>按显示器选择分辨率；配置较高的电脑可以把分辨率调高。</li>
+<li>保存后启动游戏，需要更强画质的话，进游戏设置的画面选项里开启增强。</li>
+</ol>
+<h3>改了分辨率却没变化</h3>
+<p>整合版说明给出的办法是：重新双击游戏根目录的「一键注册表.bat」，然后再打开 InitSetting 设置一次。如果之前移动过游戏文件夹，也要先重新打一次注册表。完整排查顺序见 <a href="https://cn-7zip.com.cn/guide/hs-initsetting-resolution/">InitSetting 改分辨率不生效怎么办</a>，注册表文件的用法见 <a href="https://cn-7zip.com.cn/guide/hs-registry-bat/">「一键注册表.bat」怎么用</a>。</p>
+
+<h2>第 4 步：hs人物卡怎么用、放在哪个位置</h2>
+<p>人物卡是带角色数据的 png 图片。hs人物卡位置在游戏目录下的 <code>UserData\chara\female</code>，女性人物卡默认放这里：</p>
+<ul>
+<li><strong>加入人物卡：</strong>把 png 人物卡复制进 <code>\HoneySelect\UserData\chara\female</code>，重新进游戏就能读取。</li>
+<li><strong>减少人物卡：</strong>把不想要的 png 从该目录移出去。v2.0 硬盘版整合了约 2000 张卡，人物卡太多会拖慢读取，打开游戏卡的话可以按需删减。</li>
+<li><strong>放进去却看不到：</strong>进游戏后要先登记房间，登记之后才能看到全部人物存档。</li>
+<li><strong>不要混用：</strong>Honey Select 2 的人物卡和 MOD 与初代不互通，别放进初代目录。</li>
+</ul>
+<p>目录结构和删减方法见 <a href="https://cn-7zip.com.cn/guide/hs-character-card-folder/">Honey Select 人物卡放在哪个文件夹</a>；登记房间的步骤见 <a href="https://cn-7zip.com.cn/guide/hs-register-room/">Honey Select 登记房间怎么做</a>。</p>
+
+<h2>MOD 要不要另外装</h2>
+<p>v2.0 硬盘版的说明写明 MOD 已经整合进游戏，直接体验就可以。所以刚装好时不用急着找 honey select mod下载，先确认游戏能正常启动、人物卡能正常读取。以后如果要自己加 MOD，注意只用以初代 Honey Select 为目标的 MOD，HS2 的 MOD 和插件不能通用，区别见 <a href="https://cn-7zip.com.cn/guide/hs-vs-hs2/">Honey Select 和 Honey Select 2 有什么区别</a>。</p>
+
+<h2>honeyselect打不开：按这个顺序排查</h2>
+<div class="tw"><table>
+<thead><tr><th>现象</th><th>先检查</th></tr></thead>
+<tbody>
+<tr><td>启动时弹窗然后闪退</td><td>关闭 360 等安全软件后再启动</td></tr>
+<tr><td>双击没反应、白屏</td><td>确认解压目录是纯英文路径</td></tr>
+<tr><td>点错程序</td><td>64 位系统用 HoneySelect_64.exe</td></tr>
+<tr><td>提示找不到安装路径，或移动过目录</td><td>双击根目录的「一键注册表.bat」重新注册</td></tr>
+<tr><td>进游戏看不到全部人物</td><td>先登记房间，再确认人物卡目录</td></tr>
+</tbody></table></div>
+<p>弹窗闪退的详细说明见 <a href="https://cn-7zip.com.cn/guide/hs-360-crash/">Honey Select 弹窗闪退怎么办</a>，全部 6 步安装流程见 <a href="https://cn-7zip.com.cn/guide/">Honey Select 安装教程与常见问题</a>。</p>
+
+<h2>常见问题</h2>
+<h3>honeyselect中文名是什么？</h3>
+<p>Honey Select（日文 ハニーセレクト）中文常称「甜蜜选择」，简称 HS。系列介绍见 <a href="https://cn-7zip.com.cn/honey-select/">Honey Select 专题</a>。</p>
+<h3>游戏目录换了位置，要重新设置吗？</h3>
+<p>要。把游戏放到最终位置后，再双击根目录的「一键注册表.bat」，每次换目录都要重新注册。</p>
+<h3>人物卡太多导致读取慢怎么办？</h3>
+<p>把一部分 png 人物卡从 <code>UserData\chara\female</code> 移出去，留常用的即可，移出去的卡可以另外存档备份。</p>
+
+<h2>下载与更多资料</h2>
+<p>版本说明和安装教程的汇总在 <a href="https://cn-7zip.com.cn/">HoneySelect 资源站</a>。需要完整下载、Honey Select 2 或其他 I社作品，可以前往主站：</p>
+<p><a class="btn" href="https://illusiong.com/">前往 illusiong.com 下载</a></p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，内容仅供参考，更新于 2026-12-15。 <a href="https://wailianbot1.github.io/cn-7zip-com-cn/">返回解压教程</a></footer>
+</main>
+</body>
+</html>

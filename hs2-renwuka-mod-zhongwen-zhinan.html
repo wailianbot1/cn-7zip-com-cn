@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Select 2 中文设置与人物卡导入路径：honeyselect2中文在哪调、hs2人物卡放哪、MOD 不互通和 Studio 打不开排查</title>
+<meta name="description" content="Honey Select 2（甜心选择2）电脑端设置与排查指南：honeyselect2中文设置在哪调、改不了中文怎么办，hs2人物卡放哪、导入路径与导入后没有衣服的原因，HS2 与初代 MOD 不互通，以及 Studio 工作室打不开的排查顺序。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wailianbot1.github.io/cn-7zip-com-cn/hs2-renwuka-mod-zhongwen-zhinan.html">
+<meta property="og:title" content="Honey Select 2 中文设置与人物卡导入路径：honeyselect2中文在哪调、hs2人物卡放哪、MOD 不互通和 Studio 打不开排查">
+<meta property="og:description" content="Honey Select 2（甜心选择2）电脑端设置与排查指南：honeyselect2中文设置在哪调、改不了中文怎么办，hs2人物卡放哪、导入路径与导入后没有衣服的原因，HS2 与初代 MOD 不互通，以及 Studio 工作室打不开的排查顺序。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/cn-7zip-com-cn/hs2-renwuka-mod-zhongwen-zhinan.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Honey Select 2 中文设置与人物卡导入路径：honeyselect2中文在哪调、hs2人物卡放哪、MOD 不互通和 Studio 打不开排查","description":"Honey Select 2（甜心选择2）电脑端设置与排查指南：honeyselect2中文设置在哪调、改不了中文怎么办，hs2人物卡放哪、导入路径与导入后没有衣服的原因，HS2 与初代 MOD 不互通，以及 Studio 工作室打不开的排查顺序。","inLanguage":"zh-CN","mainEntityOfPage":"https://wailianbot1.github.io/cn-7zip-com-cn/hs2-renwuka-mod-zhongwen-zhinan.html","author":{"@type":"Organization","name":"游戏资料笔记"},"datePublished":"2026-12-24"}</script>
+<style>
+body{margin:0;background:#f3f7ff;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#1f6feb;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #1f6feb;padding-left:10px;margin:1.6em 0 .6em}
+h3{font-size:1.05rem;margin:1.2em 0 .4em}
+a{color:#1f6feb} code{background:#f3f7ff;padding:1px 5px;border-radius:3px;font-size:.95em;word-break:break-all}
+.tw{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:1em 0;min-width:480px} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top} th{background:#f3f7ff}
+ol li,ul li{margin:.3em 0}
+.btn{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 22px;border-radius:6px;font-weight:bold;margin:.4em 0}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+@media (max-width:480px){main{padding:16px 14px 40px}h1{font-size:1.35rem}h2{font-size:1.12rem}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/cn-7zip-com-cn/">大体积游戏压缩包解压教程</a> › <a href="honey-select-guide.html">Honey Select 安装设置</a> › Honey Select 2 中文与人物卡</div>
+<article>
+<h1>Honey Select 2 中文设置与人物卡导入路径：从 honeyselect2中文在哪调到 Studio 打不开</h1>
+<p>Honey Select 2（简称 HS2，中文常叫「甜心选择2」）装好之后，玩家最常卡住的是四件事：界面不是中文或者找不到中文在哪调、人物卡复制进去却看不到、导入的人物卡没有衣服，以及工作室模式打不开。这篇按顺序把设置和排查走一遍，并特别说明 HS2 与初代 Honey Select 之间哪些东西不能混用。</p>
+<p>说明：本页为玩家整理的资料笔记，与 ILLUSION、ILLGAMES 无隶属关系；Honey Select 2 与初代 Honey Select 都只能在电脑上玩，没有手机版、安卓版。HS2 的版本定位和与初代的区别，可先看 <a href="https://cn-7zip.com.cn/honey-select-2/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 2 专题</a>。</p>
+
+<h2>开始前：确认 HS2 和初代是两个游戏</h2>
+<p>Honey Select 2 是 2020 年推出的全新引擎续作，不是初代 Honey Select 的更新补丁。两代之间人物卡、MOD 和插件都不互通，所以在调整中文、导入人物卡或添加 MOD 之前，先确认手里的游戏和文件属于哪一代。</p>
+<div class="tw"><table>
+<thead><tr><th>对比项</th><th>初代 Honey Select</th><th>Honey Select 2</th></tr></thead>
+<tbody>
+<tr><td>发售年份</td><td>2015 年</td><td>2020 年</td></tr>
+<tr><td>人物卡</td><td>只能在初代读取</td><td>只能在 HS2 读取，与初代不互通</td></tr>
+<tr><td>MOD 与插件</td><td>整合版已整合 MOD</td><td>需使用 HS2 对应的 MOD 与插件，与初代不互通</td></tr>
+<tr><td>运行平台</td><td>Windows 电脑端</td><td>Windows 电脑端</td></tr>
+</tbody></table></div>
+<p>更完整的对照见 <a href="https://cn-7zip.com.cn/guide/hs-vs-hs2/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 和 Honey Select 2 有什么区别</a>。HS2 应单独解压到纯英文目录，例如 <code>D:\Games\HS2</code>，不要和初代放在同一个文件夹。</p>
+
+<h2>一、honeyselect2中文设置在哪调</h2>
+<p>搜索里常见「honeyselect2中文设置」「honeyselect2中文在哪调」「hs2改不了中文」。处理时可以按下面的顺序检查：</p>
+<ol>
+<li>先看整合版说明。汉化整合版一般解压后就是中文界面，不需要另外设置语言。</li>
+<li>如果界面是日文或英文，打开游戏目录里的设置程序（常见名称为 InitSetting 一类的配置工具），查看语言选项并选择中文，保存后重新启动游戏。</li>
+<li>设置程序本身打不开时，先确认游戏放在纯英文路径，并关闭 360 等安全软件后再试。</li>
+<li>移动过游戏文件夹之后，配置可能仍指向旧路径，需要重新确认路径后再设置。</li>
+</ol>
+<p>初代整合版的语言和分辨率都在 InitSetting 里调整，改了不生效的处理方法见 <a href="https://cn-7zip.com.cn/guide/hs-initsetting-resolution/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">InitSetting 改分辨率不生效怎么办</a>；初代两个整合版都是中文汉化版，区别见 <a href="https://cn-7zip.com.cn/guide/hs-v2-or-z4k/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 4K 整合版怎么选</a>。</p>
+
+<h2>二、hs2人物卡放哪：导入路径与步骤</h2>
+<p>人物卡是写入了角色数据的 png 图片。HS2 的人物卡放在游戏目录下的 <code>UserData</code> 中：</p>
+<div class="tw"><table>
+<thead><tr><th>文件类型</th><th>放置目录</th></tr></thead>
+<tbody>
+<tr><td>女性人物卡（png）</td><td><code>UserData\chara\female</code></td></tr>
+<tr><td>男性人物卡（png）</td><td><code>UserData\chara\male</code></td></tr>
+<tr><td>服装预设</td><td><code>UserData\coordinate</code></td></tr>
+</tbody></table></div>
+<ol>
+<li>完全退出游戏。</li>
+<li>如果是合集压缩包，先解压，再按男女分别复制到对应目录，不要把整个压缩包放进游戏根目录。</li>
+<li>启动游戏，在角色选择界面查看新人物卡。</li>
+<li>列表没有变化时，重启一次游戏，并检查文件扩展名是否仍为 png。</li>
+</ol>
+<h3>导入后看不到人物卡</h3>
+<p>常见原因有三种：放错了目录（例如放进了初代目录）、卡片属于另一代作品、或者 png 文件在转发过程中被压缩导致数据损坏。逐项核对即可。目录结构与人物卡过多时的删减方法见 <a href="https://cn-7zip.com.cn/guide/hs-character-card-folder/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 人物卡放在哪个文件夹</a>。</p>
+<h3>hs2人物卡导入后没有衣服</h3>
+<p>人物卡保存的是捏脸、体型和搭配信息，卡片用到的服装、发型往往来自外部 MOD。本地缺少这些 MOD 时，游戏会用默认内容替代，看起来就像没有衣服或发型变了。按卡片说明补齐对应的 HS2 MOD 后，重新启动游戏再读取即可。</p>
+
+<h2>三、HS2 的 MOD 放哪，为什么和初代不互通</h2>
+<p>HS2 的服装、发型等扩展资源通常是 zipmod 文件，放在游戏目录的 <code>mods</code> 文件夹中，由插件读取，不需要解压。遇到 MOD 加载不出来，可以这样查：</p>
+<ul>
+<li>启动一次游戏后，看插件日志的修改时间是否更新，没有更新说明插件没有正常启动。</li>
+<li>检查扩展名是否仍为 zipmod，有没有被改成 zip 或多套了一层文件夹。</li>
+<li>同一个 MOD 存在多个版本时只保留一个，避免重复文件造成加载不稳定。</li>
+<li>不要把初代的 MOD 放进 HS2，也不要把 HS2 的 MOD 放进初代，两边都不生效。</li>
+</ul>
+<p>初代整合版的情况不同：整合版已经把 MOD 整合进游戏，不需要另外安装，说明见 <a href="https://cn-7zip.com.cn/guide/hs-mod-integrated/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 整合版的 MOD 要不要另装</a>。</p>
+
+<h2>四、Studio 工作室打不开怎么排查</h2>
+<p>工作室模式用于摆姿势、布置场景和调整镜头，它和游戏本体不是同一个启动入口。遇到「hs2工作室打不开」时，先分清是游戏本体还是工作室打不开，再按现象排查：</p>
+<div class="tw"><table>
+<thead><tr><th>现象</th><th>先检查</th></tr></thead>
+<tbody>
+<tr><td>双击后没有窗口</td><td>在任务管理器里看有没有进程；检查文件是否完整、是否被安全软件拦截</td></tr>
+<tr><td>有窗口但黑屏</td><td>尝试切换窗口模式，检查显卡驱动</td></tr>
+<tr><td>白屏停留很久</td><td>MOD 较多时首次建立索引较慢，等待磁盘读取结束</td></tr>
+<tr><td>移动过目录后打不开</td><td>确认路径是纯英文，初代整合版可重新运行根目录的注册表文件</td></tr>
+<tr><td>工作室加载很慢</td><td>人物卡过多会拖慢加载，可按需把不常用的卡移出目录</td></tr>
+</tbody></table></div>
+<p>初代 HoneyStudio 的入口是游戏根目录的 <code>HoneyStudio_64.exe</code>（64 位系统）或 <code>HoneyStudio_32.exe</code>（32 位系统），详细说明见 <a href="https://cn-7zip.com.cn/guide/hs-studio-mode/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">HoneyStudio 工作室怎么打开</a>，启动程序的区别见 <a href="https://cn-7zip.com.cn/guide/hs-64-32-exe/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">HoneySelect_64.exe 和 HoneySelect_32.exe 该点哪个</a>。</p>
+
+<h2>常见问题</h2>
+<h3>HS2 的人物卡能放进初代吗？</h3>
+<p>不能。两代人物卡、MOD 和插件都不互通，需要分开存放。</p>
+<h3>HS2 有手机版吗？</h3>
+<p>没有。Honey Select 2 只能在电脑上玩，没有手机版、安卓版。</p>
+<h3>中文设置改了没变化怎么办？</h3>
+<p>保存设置后完全退出并重新启动游戏；仍无变化时，确认游戏在纯英文路径，并检查设置程序是否正常打开。</p>
+
+<h2>下载与更多资料</h2>
+<p>初代 Honey Select 的安装教程总览见 <a href="https://cn-7zip.com.cn/guide/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">安装教程与常见问题</a>，系列介绍见 <a href="https://cn-7zip.com.cn/honey-select/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">Honey Select 专题</a>，站内资料汇总见 <a href="https://cn-7zip.com.cn/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">HoneySelect 资源站</a>。需要完整的 Honey Select 2 整合资源或其他作品，可以前往主站：</p>
+<p><a class="btn" href="https://illusiong.com/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261224">前往 illusiong.com 下载</a></p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，与 ILLUSION、ILLGAMES 无隶属关系，内容仅供参考，更新于 2026-12-24。 <a href="https://wailianbot1.github.io/cn-7zip-com-cn/">返回解压教程</a></footer>
+</main>
+</body>
+</html>

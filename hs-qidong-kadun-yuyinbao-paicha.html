@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Select 启动打不开怎么办：弹窗闪退、注册表、画面卡顿黑屏与语音包排查</title>
+<meta name="description" content="Honey Select 电脑端排查指南：启动打不开、弹窗闪退先关闭 360，提示找不到安装路径重新打一键注册表，画面卡顿、帧数低、黑屏与 InitSetting 分辨率设置，语音包放置与没有声音的排查，以及两个 4K 整合版怎么选。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wailianbot1.github.io/cn-7zip-com-cn/hs-qidong-kadun-yuyinbao-paicha.html">
+<meta property="og:title" content="Honey Select 启动打不开怎么办：弹窗闪退、注册表、画面卡顿黑屏与语音包排查">
+<meta property="og:description" content="Honey Select 电脑端排查指南：启动打不开、弹窗闪退先关闭 360，提示找不到安装路径重新打一键注册表，画面卡顿、帧数低、黑屏与 InitSetting 分辨率设置，语音包放置与没有声音的排查，以及两个 4K 整合版怎么选。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/cn-7zip-com-cn/hs-qidong-kadun-yuyinbao-paicha.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Honey Select 启动打不开怎么办：弹窗闪退、注册表、画面卡顿黑屏与语音包排查","description":"Honey Select 电脑端排查指南：启动打不开、弹窗闪退先关闭 360，提示找不到安装路径重新打一键注册表，画面卡顿、帧数低、黑屏与 InitSetting 分辨率设置，语音包放置与没有声音的排查，以及两个 4K 整合版怎么选。","inLanguage":"zh-CN","mainEntityOfPage":"https://wailianbot1.github.io/cn-7zip-com-cn/hs-qidong-kadun-yuyinbao-paicha.html","author":{"@type":"Organization","name":"游戏资料笔记"},"datePublished":"2026-12-27"}</script>
+<style>
+body{margin:0;background:#f3f7ff;color:#222;font:16px/1.85 "Microsoft YaHei","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#1f6feb;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #1f6feb;padding-left:10px;margin:1.6em 0 .6em}
+h3{font-size:1.05rem;margin:1.2em 0 .4em}
+a{color:#1f6feb} code{background:#f3f7ff;padding:1px 5px;border-radius:3px;font-size:.95em;word-break:break-all}
+.tw{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:1em 0;min-width:480px} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top} th{background:#f3f7ff}
+ol li,ul li{margin:.3em 0}
+.btn{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 22px;border-radius:6px;font-weight:bold;margin:.4em 0}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+@media (max-width:480px){main{padding:16px 14px 40px}h1{font-size:1.35rem}h2{font-size:1.12rem}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/cn-7zip-com-cn/">大体积游戏压缩包解压教程</a> › <a href="honey-select-guide.html">Honey Select 安装设置</a> › 启动、卡顿与语音包排查</div>
+<article>
+<h1>Honey Select 启动打不开怎么办：弹窗闪退、注册表、画面卡顿黑屏与语音包排查</h1>
+<p>Honey Select（中文常叫「甜心选择」）和续作 Honey Select 2（甜心选择2）都是体积很大的电脑游戏，整合版动辄几十 GB。解压完成之后，玩家最常遇到的麻烦集中在三类：一是双击启动程序没反应、弹出窗口后闪退，或者提示找不到安装路径；二是进了游戏画面卡顿、帧数低、黑屏，或者改了分辨率没有变化；三是想换中文语音，却不知道语音包放在哪里、为什么放好了没有声音。这篇按这三类问题的顺序整理电脑端的排查方法，并顺带说明两个 4K 整合版怎么选。</p>
+<p>说明：本页为玩家整理的资料笔记，与 ILLUSION、ILLGAMES 无隶属关系；Honey Select 与 Honey Select 2 都只能在电脑上玩，没有手机版、安卓版。搜索结果里出现的「手机版」「安卓版」并不存在，请不要下载来路不明的所谓移动端安装包。</p>
+
+<h2>开始前：先确认三件基础事项</h2>
+<p>很多启动和画面问题，根源都在解压和路径上。排查之前先核对下面三点，能省掉大量反复尝试：</p>
+<ol>
+<li><strong>用整合版自带的自解压程序解压。</strong>例如双击「HS完美整合版.exe」，解压完成后桌面会生成快捷方式，不需要再用其他软件二次解压。</li>
+<li><strong>解压路径使用纯英文。</strong>例如 <code>D:\Games\HoneySelect</code>，路径里有中文、空格或特殊符号时，部分文件和插件可能读取失败，表现为启动异常、贴图缺失或语音不生效。</li>
+<li><strong>两个整合版不要解压到同一个目录。</strong>文件互相覆盖会造成路径冲突，之后很难判断是哪一个文件出了问题。</li>
+</ol>
+<p>纯英文路径的原因和示例，可以参考站内的 <a href="https://cn-7zip.com.cn/guide/hs-english-path/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 整合版为什么要纯英文路径解压</a>。</p>
+
+<h2>一、启动打不开、弹窗闪退怎么排查</h2>
+<h3>1. 先关闭 360 等安全软件</h3>
+<p>启动时弹出窗口然后闪退，是整合版里最常见的情况。v2.0 硬盘版的说明里写得很直接：如遇游戏弹窗闪退，关闭 360 即可解决。其他安全软件同理，先退出实时防护，再重新启动游戏。如果确认是安全软件误拦，可以把游戏目录加入信任列表，之后就不必每次手动关闭。</p>
+<p>完整的处理顺序见 <a href="https://cn-7zip.com.cn/guide/hs-360-crash/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 弹窗闪退怎么办</a>。</p>
+<h3>2. 按系统位数选择启动程序</h3>
+<p>解压后的目录里会同时出现 <code>HoneySelect_32.exe</code>、<code>HoneySelect_64.exe</code>、<code>HoneyStudio_32.exe</code>、<code>HoneyStudio_64.exe</code>。区别只有两点：系统位数，以及进游戏还是进工作室。现在的电脑基本都是 64 位系统，进游戏优先双击 <code>HoneySelect_64.exe</code>；摄影工作室模式则用 <code>HoneyStudio_64.exe</code> 打开，两者不是同一个入口。对照说明见 <a href="https://cn-7zip.com.cn/guide/hs-64-32-exe/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">HoneySelect_64.exe 和 HoneySelect_32.exe 该点哪个</a>，工作室入口见 <a href="https://cn-7zip.com.cn/guide/hs-studio-mode/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">HoneyStudio 工作室怎么打开</a>。</p>
+<h3>3. 双击没反应时看任务管理器</h3>
+<p>双击之后屏幕上什么都没有，可以打开任务管理器，看进程列表里有没有对应的游戏进程。如果进程存在但没有窗口，多半是窗口跑到了屏幕外，或者正在后台读取大量文件，等一会儿再看；如果进程一闪就消失，回到前面两步，检查安全软件和启动程序是否选对。另外确认解压是否完整：整合版文件数量很多，下载中断或解压中途报错，都可能造成启动程序找不到依赖文件。</p>
+<h3>4. 提示找不到安装路径：重新打注册表</h3>
+<p>游戏根目录里有一个「一键注册表.bat」，平时不用管它，遇到三种情况再双击：把游戏移动到别的文件夹之后；游戏提示找不到安装路径；改分辨率不成功。正确做法是先把游戏放到最终位置，再双击「一键注册表.bat」，之后再用启动程序进入游戏。每换一次目录都要重新注册一次。详细说明见 <a href="https://cn-7zip.com.cn/guide/hs-registry-bat/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">「一键注册表.bat」怎么用</a>。</p>
+<div class="tw"><table>
+<thead><tr><th>现象</th><th>先检查</th></tr></thead>
+<tbody>
+<tr><td>弹出窗口后闪退</td><td>关闭 360 等安全软件再启动</td></tr>
+<tr><td>双击没反应</td><td>看任务管理器进程；确认解压完整、路径纯英文</td></tr>
+<tr><td>提示找不到安装路径</td><td>双击根目录「一键注册表.bat」重新注册</td></tr>
+<tr><td>移动过文件夹后打不开</td><td>重新注册，并确认启动程序位数</td></tr>
+<tr><td>进错了工作室</td><td>进游戏用 HoneySelect 开头的程序，进工作室用 HoneyStudio 开头的程序</td></tr>
+</tbody></table></div>
+
+<h2>二、画面卡顿、帧数低与黑屏</h2>
+<h3>1. 分辨率和画质在 InitSetting 里调</h3>
+<p>Honey Select 的分辨率、画质和语言都在 InitSetting 里调整。配置较高的电脑可以自行把分辨率调高，再进入游戏设置，在画面选项里开启增强；配置一般的电脑如果帧数低、画面卡顿，可以先把分辨率降一档，关闭不必要的高画质选项，再观察是否流畅。</p>
+<h3>2. 改了分辨率没有变化</h3>
+<p>分辨率改了却不生效，是整合版里很常见的问题。整合版说明给出的办法是：更改分辨率不成功，请重新打上注册表。也就是先双击游戏根目录的「一键注册表.bat」，再打开 InitSetting 重新设置一次。具体步骤见 <a href="https://cn-7zip.com.cn/guide/hs-initsetting-resolution/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">InitSetting 改了分辨率没变化怎么办</a>。</p>
+<h3>3. 黑屏或画面异常</h3>
+<p>进入游戏后黑屏、只有声音没有画面，或者画面过亮、出现花屏，可以按下面的顺序检查：</p>
+<ul>
+<li>先切换窗口模式和全屏模式各试一次，排除显示模式不兼容。</li>
+<li>把分辨率改回显示器常用的分辨率，避免设置了显示器不支持的分辨率。</li>
+<li>更新显卡驱动，并在显卡控制面板里确认游戏使用的是独立显卡。</li>
+<li>关闭后台的录屏软件、直播软件和正在全盘扫描的安全软件，它们会占用显卡和硬盘资源。</li>
+<li>如果黑屏同时伴随闪退，先按弹窗闪退的办法关闭安全软件，再重新启动。</li>
+</ul>
+<h3>4. 加载慢、切换角色卡顿</h3>
+<p>人物卡数量很多时，进入角色选择界面会明显变慢，切换角色也可能卡顿。女性人物卡（png）默认放在 <code>\HoneySelect\UserData\chara\female</code>，可以把暂时不用的人物卡移到游戏目录以外的备份文件夹，只保留常用的一部分。目录结构和整理方法见 <a href="https://cn-7zip.com.cn/guide/hs-character-card-folder/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 人物卡放在哪个文件夹</a>。另外，游戏放在机械硬盘上时首次加载会比固态硬盘慢，这属于正常现象，不必当成故障。</p>
+
+<h2>三、语音包放哪，为什么放好了没有声音</h2>
+<p>想把角色配音换成中文语音的玩家，常会搜索语音包放在哪个文件夹、声音文件放哪。语音资源大致分三类，放置位置各不相同：</p>
+<div class="tw"><table>
+<thead><tr><th>语音资源类型</th><th>常见形式</th><th>放置思路</th></tr></thead>
+<tbody>
+<tr><td>替换原有配音的语音包</td><td>压缩包，解压后是音频文件或打包文件</td><td>按语音包自带说明放到对应的声音目录</td></tr>
+<tr><td>插件形式的语音扩展</td><td>插件文件及配置</td><td>按说明放进插件目录，由插件在运行时加载</td></tr>
+<tr><td>工作室用的声音素材</td><td>音频素材</td><td>放进工作室读取的音频目录，在工作室中调用</td></tr>
+</tbody></table></div>
+<p>最稳妥的做法是先看语音包附带的说明文件，确认它属于哪一类，再决定放进哪个文件夹，不要把所有文件一股脑丢进游戏根目录。放好之后仍然没有声音，可以这样排查：</p>
+<ol>
+<li>检查系统音量和游戏内音量，确认主音量、语音音量没有被静音。</li>
+<li>确认压缩包已经解压，并且没有多套一层文件夹，否则实际文件会比预期深一级。</li>
+<li>替换类语音文件的文件名往往要和原文件一致才能覆盖生效，改过名字或被加上后缀都会导致不生效。</li>
+<li>确认语音包对应的游戏版本。Honey Select 2 是新引擎续作，人物卡、MOD 和插件都与初代不互通，语音资源同样不要跨代混用。</li>
+<li>放好后完全退出游戏再重新启动，进入有配音的场景试听。</li>
+</ol>
+<p>还要注意，界面汉化和语音是两回事：整合版解压后界面就是中文，但这不代表配音也是中文，配音取决于语音资源和游戏版本。初代整合版的 MOD 已经整合进游戏，不需要另外安装，说明见 <a href="https://cn-7zip.com.cn/guide/hs-mod-integrated/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 整合版的 MOD 要不要另装</a>。</p>
+
+<h2>四、两个 4K 整合版怎么选</h2>
+<p>站内整理了两个常见的 Honey Select 4K 整合版，都是中文汉化版，侧重点不同：</p>
+<div class="tw"><table>
+<thead><tr><th>对比项</th><th>HS高清4K整合版 v2.0（硬盘版）</th><th>HoneySelect 4K 10.1–16.0 汉化整合版</th></tr></thead>
+<tbody>
+<tr><td>体量</td><td>硬盘版</td><td>约 86.8 GB，13,715 个文件</td></tr>
+<tr><td>内容</td><td>升级档 + 预约特典 + DLC + MOD + 约 2000 张人物卡</td><td>16.0 最新整合汉化，含大量人物角色与人物图片</td></tr>
+<tr><td>适合谁</td><td>硬盘空间有限、想先玩起来的玩家</td><td>打算长期游玩、希望一次备齐较新内容的玩家</td></tr>
+<tr><td>运行平台</td><td>Windows 电脑端</td><td>Windows 电脑端</td></tr>
+</tbody></table></div>
+<p>两个版本的完整对照见 <a href="https://cn-7zip.com.cn/guide/hs-v2-or-z4k/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 4K 整合版怎么选</a>。如果想玩的是续作，先看 <a href="https://cn-7zip.com.cn/honey-select-2/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 2 专题</a>，确认手里的资源属于哪一代，再开始安装。</p>
+
+<h2>常见问题</h2>
+<h3>Honey Select 有手机版吗？</h3>
+<p>没有。Honey Select 与 Honey Select 2 都只能在电脑上玩，没有手机版、安卓版。</p>
+<h3>启动闪退，关掉安全软件还是不行怎么办？</h3>
+<p>依次确认解压路径是纯英文、启动程序位数选对、解压完整；移动过目录的话，重新双击「一键注册表.bat」。</p>
+<h3>「一键注册表.bat」每次启动都要运行吗？</h3>
+<p>不用。只有移动过游戏目录、提示找不到安装路径、或者改分辨率不成功时才需要重新运行。</p>
+<h3>画面卡顿一定是电脑配置不够吗？</h3>
+<p>不一定。分辨率和画质过高、后台程序占用资源、人物卡过多导致加载慢，都会造成卡顿，先逐项排除再考虑硬件。</p>
+
+<h2>下载与更多资料</h2>
+<p>初代 Honey Select 的背景介绍见 <a href="https://cn-7zip.com.cn/honey-select/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">Honey Select 专题</a>，全部安装与排错文章见 <a href="https://cn-7zip.com.cn/guide/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">安装教程与常见问题</a>。需要完整的 Honey Select 整合版或其他电脑游戏资源，可以前往主站：</p>
+<p><a class="btn" href="https://illusiong.com/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=cn7zip-20261227-pm">前往 illusiong.com 下载</a></p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，与 ILLUSION、ILLGAMES 无隶属关系，内容仅供参考，更新于 2026-12-27。 <a href="https://wailianbot1.github.io/cn-7zip-com-cn/">返回解压教程</a></footer>
+</main>
+</body>
+</html>
